@@ -1,0 +1,7 @@
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\bin\Debug\Ejercicio01_C#.exe.config
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\bin\Debug\Ejercicio01_C#.exe
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\bin\Debug\Ejercicio01_C#.pdb
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\obj\Debug\Ejercicio01_C#.csproj.AssemblyReference.cache
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\obj\Debug\Ejercicio01_C#.csproj.CoreCompileInputs.cache
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\obj\Debug\Ejercicio01_C#.exe
+C:\Users\W11\Desktop\PRACTICA_SEM5\Ejercicio01_C#\Ejercicio01_C#\obj\Debug\Ejercicio01_C#.pdb

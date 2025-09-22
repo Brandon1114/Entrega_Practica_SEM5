@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\W11\\Desktop\\PRACTICA_SEM5\\Ejercicio01_C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1B045F-A07D-47BC-BE6B-D28981C14D5F}|Ejercicio01_C#\\Ejercicio01_C#.csproj|c:\\users\\w11\\desktop\\practica_sem5\\ejercicio01_c#\\ejercicio01_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1B045F-A07D-47BC-BE6B-D28981C14D5F}|Ejercicio01_C#\\Ejercicio01_C#.csproj|solutionrelative:ejercicio01_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 104,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\W11\\Desktop\\PRACTICA_SEM5\\Ejercicio01_C#\\Ejercicio01_C#\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio01_C#\\Program.cs",
+              "ToolTip": "C:\\Users\\W11\\Desktop\\PRACTICA_SEM5\\Ejercicio01_C#\\Ejercicio01_C#\\Program.cs",
+              "RelativeToolTip": "Ejercicio01_C#\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T00:03:45.486Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
